@@ -2,8 +2,8 @@
 
 You've found the wiki for Machine Thinking's first group project!
 
-MT's collaborative volunteer projects use:
-* Github's [Issues](https://github.com/MT-Group-Projects/automaton/issues) and [Projects] (LINK) features for project management
+MT's collaborative volunteer projects utilize:
+* GitHub's [Issues](https://github.com/MT-Group-Projects/automaton/issues) and [Projects] (LINK) features for project management
 * [Discord] (LINK) for communication & discussion
 * [MT's YouTube channel](https://www.youtube.com/@machinethinking) for global project updates
 
