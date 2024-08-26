@@ -14,3 +14,12 @@ Here you will find details about Maillardet's Automaton, our Project and its Pha
 * Project Management
 ## Meetings
 * Notes & Recordings
+
+
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
