@@ -11,7 +11,7 @@ Thank you for your interest and for following along, and see here for [How to Ge
 
 ## About
 * [The Automaton](About_the_Automaton)
-* [The Project and its Phases](About_the_Project)
+* [Our Project and its Phases](About_the_Project)
 ## Reference
 * Photos
 * Video
