@@ -7,7 +7,7 @@ MT's collaborative volunteer projects:
 * our communication platform is [Discord](https://discord.gg/FCxY5CmZaKN)
 * our updates appear on [MT's YouTube channel](https://www.youtube.com/@machinethinking)
 
-Thank you for your interest and for following along, and see here for [How to Get Involved](How to Get Involved)!
+Thank you for your interest and for following along, and see here for [How to Get Involved](How_to_Get_Involved)!
 
 ## About
 * [The Automaton](About)
