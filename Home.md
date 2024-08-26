@@ -10,8 +10,8 @@ About MT's collaborative volunteer projects:
 Thank you for your interest and for following along, and see here for [How to Get Involved](How_to_Get_Involved)!
 
 ## About
-* [The Automaton](About)
-* The Project
+* [The Automaton](About_the_Automaton)
+* [The Project and its Phases](About_the_Project)
 ## Reference
 * Photos
 * Video
