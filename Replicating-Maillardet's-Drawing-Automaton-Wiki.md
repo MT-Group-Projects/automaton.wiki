@@ -3,7 +3,7 @@
 Here you will find details about Maillardet's Automaton, our Project and its Phases, and How to Get Involved!
 
 ## About
-* The Automaton
+* [The Automaton](About)
 * The Project
 ## Reference
 * Photos
