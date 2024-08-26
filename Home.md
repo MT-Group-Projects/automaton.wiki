@@ -14,14 +14,13 @@ Thank you for your interest and for following along, and see here for [How to Ge
 ### About
 * [The Automaton](About_the_Automaton)
 * [Our Project and its Phases](About_the_Project)
-## Reference
+### Reference
 * Photos
 * Video
-## Teams
-* How to get involved
+### Teams
 * CAD
 * Project Management
-## Meetings
+### Meetings
 * Notes & Recordings
 
 
