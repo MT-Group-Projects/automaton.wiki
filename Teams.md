@@ -7,7 +7,7 @@ You'll need to join the Automaton Team before joining any of our subteams. Scrol
 
 ## Join the Automaton Team!
 
-Joining the team means you will have the ability to have tasks assigned to you. If you just want to follow along for now, you're welcome to join our Discord and keep an eye on the MT Group Project channels.
+Joining the team means you will have the ability to have tasks assigned to you. If you just want to follow along for now, you're welcome to keep an eye on the MT Group Project channels in our Discord server.
 
 All project contributors will be credited through our agreement to abide by the [CC BY 4.0 License].  See our [Credits] here!
 
