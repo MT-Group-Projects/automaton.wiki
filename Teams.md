@@ -7,7 +7,9 @@ You'll need to join the Automaton Team before joining any of our subteams:
 
 ## Join the Automaton Team!
 
-Joining the team means you will have the ability to have tasks assigned to you. If you just want to follow along for now, you're welcome to join our Discord and keep an eye in the MT Group Project channels.
+Joining the team means you will have the ability to have tasks assigned to you. If you just want to follow along for now, you're welcome to join our Discord and keep an eye on the MT Group Project channels.
+
+All project contributors will be credited through our agreement to abide by the [CC BY 4.0 License].
 
 Complete these steps to join our team:
 1. Join our [Discord Server]()
@@ -20,51 +22,54 @@ Once these steps are completed, you'll be notified in Discord that the `@Automat
 ### Team Expectations
 * **#1 Rule: Real life comes first!!**  
 We love that you want to help, but please only do so to the extent that you reasonably can.  You can always leave and come back later as your situation allows.
+
+
 * **Keep us informed if your situation changes.**  
 Ping `@PM Team` on Discord for any of the following:
   * changes to a username (discord, github, autodesk, etc)
+  * changes to other information collected through the Intake Survey
   * changes to your schedule that delay or prevent your completion of an assigned task
-* Visit `#mtgp-pinned-info` for project info and links.  
-Information here will be continuously updated to stay current at all times.
-* make sure you have notifications turned on for `#mtgp-announcements` and relevant team channels.  
-Relevant teams will be pinged for announcements.
-* Stay current on your specific team channels.  
+> * **Visit `#mtgp-pinned-info` for project info and links.**  
+> Information here will be continuously updated to stay current at all times.
+* **Make sure you have notifications in Discord turned on for `#mtgp-announcements` and your subteam channels.**  
+Relevant teams will be pinged for announcements, updates, and other team business.
+
+
+* **Stay current on your specific team channels.**  
 This includes back-reading so you don’t miss discussions that happened while you were offline.
-* Attend your specific team meetings or watch meeting recordings as soon as you can.  
-All meeting recording links will be posted in the wiki.
-* Follow specific team rules for notifying the PM Team of your progress.  
-See specific team sections below.
-* Ask questions if anything is unclear.  
+* **Attend your specific team meetings or watch meeting recordings as soon as you can.**  
+All [meeting recording notes & links] will be posted in the wiki.
+* **Follow specific team rules for notifying the `@PM Team` of your progress.**  
+See specific team wiki pages for more details.
+* **Ask questions if anything is unclear.**  
 We’d rather have too many questions than confusion from our team!
-* Have fun!  
-If you’re not having fun, why are you even doing this??
+* **Have fun!**  
+If you’re not having fun, why are you even doing this?? :)
 ### New member tips for getting up to speed:
 * Read through this wiki
-* Backread team channels on Discord, especially `#mtgp-announcements`
-* Watch meeting recordings
+* Back-read team channels on Discord, especially `#mtgp-announcements`
+* Watch [meeting recordings]
 * Ask questions in `#automaton-chat` on Discord
 
+## CAD Team
+We use Autodesk Fusion as our CAD program and their Team function to organize our CAD files.  
+* Fusion licences that have access the Team function:
+  * Commercial
+  * Educational
+  * Start-Up
+  * If you have a Personal license, the `@PM Team` can help you partner with another team member to share their seat. Jump here to learn more about [Seat Sharing]
 
-Here you will find details about Maillardet's Automaton, our Project and its Phases, and How to Get Involved!
+Please jump to the [CAD Team Page] to learn more about our [CAD Standards] and [Part Assignment Workflow].
+### To Join the CAD Team
+* Indicate your interest on the Intake Survey
+  * If you need to update a survey answer, please ping `@PM Team` in Discord
+* DM the email address associated with your Fusion account to `@wfrancis` on Discord so that Will can add you to the Fusion Team
+* Once you have been assigned a part, you will be given the role of `@CAD Modeler` in Discord
 
-## About
-* [The Automaton](About)
-* The Project
-## Reference
-* Photos
-* Video
-## Teams
-* How to get involved
-* CAD
-* Project Management
-## Meetings
-* Notes & Recordings
+## Project Management Team
+This team handles all the people and data management for our project.
 
-
-```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-```
+Please jump to the [PM Team Page] to learn more about the duties of this team.
+### To Join the PM Team
+* Indicate your interest on the Intake Survey
+* You will be given the role of `@PM Team` in Discord.
