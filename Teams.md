@@ -1,7 +1,7 @@
 # Automaton Team & Subteams
 
 You'll need to join the Automaton Team before joining any of our subteams. Scroll down to learn how to join each team, and use these links to learn specific team details:
-* [CAD](/CAD)
+* [CAD](./CAD)
 * [Project Management](PM)
 * [Robotics](Robotics)
 
