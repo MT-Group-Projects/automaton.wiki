@@ -9,13 +9,13 @@ You'll need to join the Automaton Team before joining any of our subteams. Scrol
 
 Joining the team means you will have the ability to have tasks assigned to you. If you just want to follow along for now, you're welcome to keep an eye on the MT Group Project channels in our Discord server.
 
-All project contributors will be credited through our agreement to abide by the [CC BY 4.0 License].  See our [Credits] here!
+All project contributors will be credited through our agreement to abide by the [CC BY 4.0 License](https://creativecommons.org/licenses/by/4.0/).  See our [Credits](../Credits) page!
 
 Complete these steps to join our team:
-1. Join our [Discord Server]()
-2. Create an account on [GitHub] if you don't already have one
-3. Fill out the [Intake Survey]()
-4. Fill out the [General Availability Survey]
+1. Join our [Discord Server](https://discord.gg/FjTkAQRNf4)
+2. Create an account on [GitHub](https://github.com/signup) (if you don't already have one)
+3. Fill out the [Intake Survey](https://docs.google.com/forms/d/e/1FAIpQLSfe4r7Xk96Bn_d9K9goLb0MOQKijrJGKT1IUNqRkombixZuuA/viewform)
+4. Fill out the [General Availability Survey](https://lettucemeet.com/l/6LK4M)
 
 Once these steps are completed, you'll be notified in Discord that the `@Automaton Team` role has been assigned to you!
 
@@ -38,7 +38,7 @@ Relevant teams will be pinged for announcements, updates, and other team busines
 * **Stay current on your specific team channels.**  
 This includes back-reading so you don’t miss discussions that happened while you were offline.
 * **Attend your specific team meetings or watch meeting recordings as soon as you can.**  
-All [meeting recording notes & links] will be posted in the wiki.
+All [meeting recording notes & links](../Meetings) will be posted in the wiki.
 * **Follow specific team rules for notifying the `@PM Team` of your progress.**  
 See specific team wiki pages for more details.
 * **Ask questions if anything is unclear.**  
@@ -48,8 +48,10 @@ If you’re not having fun, why are you even doing this?? :)
 ### New member tips for getting up to speed:
 * Read through this wiki
 * Back-read team channels on Discord, especially `#mtgp-announcements`
-* Watch [meeting recordings]
-* Ask questions in `#automaton-chat` on Discord
+* Watch [meeting recordings](Meetings)
+* Introduce yourself and ask questions in `#automaton-chat` on Discord
+
+We encourage all team members to create a post in the `#self-promotion` channel on Discord so we can all get to know each other a little better!
 
 ## CAD Team
 We use Autodesk Fusion as our CAD program and their Team function to organize our CAD files.  
@@ -57,9 +59,9 @@ We use Autodesk Fusion as our CAD program and their Team function to organize ou
   * Commercial
   * Educational
   * Start-Up
-  * If you have a Personal license, the `@PM Team` can help you partner with another team member to share their seat. Jump here to learn more about [Seat Sharing].
+  * If you have a Personal license, the `@PM Team` can help you partner with another team member to share their seat and get you access to our Fusion Team. Jump here to learn more about [Seat Sharing](CAD#seat_sharing).
 
-Please jump to the [CAD Team Page] to learn more about our [CAD Standards] and [Part Assignment Workflow].
+Please jump to the [CAD Team Page](CAD) to learn more about team duties, our [CAD Standards](CAD#cad_standards) and the [Part Assignment Workflow](CAD#part_assignments).
 ### To Join the CAD Team
 * Indicate your interest on the Intake Survey or ping `@PM Team` in Discord 
 * DM the email address associated with your Fusion account to `@wfrancis` on Discord so that Will can add you to the Fusion Team
@@ -68,7 +70,7 @@ Please jump to the [CAD Team Page] to learn more about our [CAD Standards] and [
 ## Project Management Team
 This team handles all the people and data management for our project.
 
-Please jump to the [PM Team Page] to learn more about the duties of this team.
+Please jump to the [PM Team Page](PM) to learn more about the duties of this team.
 ### To Join the PM Team
 * Indicate your interest on the Intake Survey or ping `@PM Team` in Discord
 * You will be given the role of `@PM Team` in Discord.
