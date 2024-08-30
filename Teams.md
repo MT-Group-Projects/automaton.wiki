@@ -1,6 +1,6 @@
 # Automaton Team & Subteams
 
-You'll need to join the Automaton Team before joining any of our subteams. Scroll down to learn how to join each team, or use these links to learn specific team details:
+You'll need to join the Automaton Team before joining any of our subteams. Scroll down to learn how to join each team, and use these links to learn specific team details:
 * [CAD](CAD)
 * [Project Management](PM)
 * [Robotics](Robotics)
@@ -9,7 +9,7 @@ You'll need to join the Automaton Team before joining any of our subteams. Scrol
 
 Joining the team means you will have the ability to have tasks assigned to you. If you just want to follow along for now, you're welcome to join our Discord and keep an eye on the MT Group Project channels.
 
-All project contributors will be credited through our agreement to abide by the [CC BY 4.0 License].
+All project contributors will be credited through our agreement to abide by the [CC BY 4.0 License].  See our [Credits] here!
 
 Complete these steps to join our team:
 1. Join our [Discord Server]()
@@ -57,12 +57,11 @@ We use Autodesk Fusion as our CAD program and their Team function to organize ou
   * Commercial
   * Educational
   * Start-Up
-  * If you have a Personal license, the `@PM Team` can help you partner with another team member to share their seat. Jump here to learn more about [Seat Sharing]
+  * If you have a Personal license, the `@PM Team` can help you partner with another team member to share their seat. Jump here to learn more about [Seat Sharing].
 
 Please jump to the [CAD Team Page] to learn more about our [CAD Standards] and [Part Assignment Workflow].
 ### To Join the CAD Team
-* Indicate your interest on the Intake Survey
-  * If you need to update a survey answer, please ping `@PM Team` in Discord
+* Indicate your interest on the Intake Survey or ping `@PM Team` in Discord 
 * DM the email address associated with your Fusion account to `@wfrancis` on Discord so that Will can add you to the Fusion Team
 * Once you have been assigned a part, you will be given the role of `@CAD Modeler` in Discord
 
@@ -71,5 +70,5 @@ This team handles all the people and data management for our project.
 
 Please jump to the [PM Team Page] to learn more about the duties of this team.
 ### To Join the PM Team
-* Indicate your interest on the Intake Survey
+* Indicate your interest on the Intake Survey or ping `@PM Team` in Discord
 * You will be given the role of `@PM Team` in Discord.
