@@ -1,6 +1,6 @@
 ## Welcome!
 
-You've found the wiki for Machine Thinking's first group project: The Automaton!
+You've found the wiki for Machine Thinking's first group project: Replicating Maillardet's Automaton!
 
 MT's collaborative volunteer projects utilize:
 * GitHub's [Issues](https://github.com/MT-Group-Projects/automaton/issues) and [Projects] (LINK) features for project management
