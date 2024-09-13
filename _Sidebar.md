@@ -1,7 +1,8 @@
-### About
+About
 * [The Automaton](About-the-Automaton)
 * [The Project](About-the-Project)
-### Teams
+
+Teams
 * [Join the Automaton Team!](Joining-Teams)
 * [CAD Team](CAD-Team)
 * [Project Management Team](PM-Team)
