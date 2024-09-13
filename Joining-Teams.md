@@ -82,11 +82,11 @@ Please jump to the [CAD Team Page](CAD-Team) to learn more about team duties, ou
 ## Project Management Team
 This team handles all the people and data management for our project. We primarily utilize Discord and GitHub's project management features to do this, with a few Google Suite documents to supplement.
 
-Please jump to the [PM Team Page](PM) to learn more about the duties of this team.
+Please jump to the [PM Team Page](PM-Team) to learn more about the duties of this team.
 
 ### To Join the PM Team
 * Indicate your interest on the Intake Survey or ping `@PM Team` in Discord.
-* You will be given the role of `@PM Team` in Discord, which is used for pinging the team with important info, meeting times, etc.
+* You will be given the role of `@PM Team` in Discord, which is used for pinging the team with important info, meeting times, etc, and by fellow team members who need help.
 * Once you have made a contribution to a PM task, you will be given the role of `@PM Contributor` in Discord.
 
 ## Coding Team
