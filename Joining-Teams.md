@@ -69,7 +69,7 @@ We use Autodesk Fusion as our CAD program and their Team function to organize ou
   * Commercial
   * Educational
   * Start-Up
-  * If you have a Personal license, the `@PM Team` can help you partner with another team member to share their seat and get you access to our Fusion Team. See here to learn more about [Seat Sharing](CAD-Team#seat_sharing).
+* If you have a Personal license, the `@PM Team` can help you partner with another team member to share their seat and get you access to our Fusion Team. See here to learn more about [Seat Sharing](CAD-Team#seat_sharing).
 
 Please jump to the [CAD Team Page](CAD-Team) to learn more about team duties, our [CAD Standards](CAD-Team#cad_standards) and the [Part Assignment Workflow](CAD-Team#part_assignments).
 
