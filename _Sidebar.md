@@ -3,7 +3,7 @@
 ### [About The Automaton](About-the-Automaton)
 ### [About The Project](About-the-Project)
 ***
-### [Join the Automaton Team!](Joining-Teams)
+### [Join Our Teams!](Joining-Teams)
 ***
 ### [CAD Team](CAD-Team)
 ### [Project Management Team](PM-Team)
