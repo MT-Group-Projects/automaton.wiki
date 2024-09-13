@@ -13,8 +13,8 @@ Thank you for your interest and for following along, and jump here for [How to G
 
 # Replicating Maillardet's Drawing Automaton
 ### About
-* [The Automaton](About_the_Automaton)
-* [The Project](About_the_Project)
+* [The Automaton](About-the-Automaton)
+* [The Project](About-the-Project)
 ### Teams
 * [Join the Automaton Team](Teams)
 * [CAD Team](Teams/CAD)
