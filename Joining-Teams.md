@@ -7,13 +7,13 @@
 # Join the Automaton Team!
 Joining the team means:
 * You will receive the pingable Discord role `@Automaton Team`, which is used to inform the team about important info and events.
-* You will be added to the credits list for any work you contribute.
 * You will gain the ability to have tasks assigned to you inside GitHub. 
+* You will be added to the credits list for any work you contribute.
+  * All project contributors will be credited through our mutual agreement to abide by the [CC BY 4.0 License](https://creativecommons.org/licenses/by/4.0/).
+  * See our [Credits](Credits) page!
 
 > [!TIP]
-> If you just want to follow along for now, you're welcome to keep an eye on the MT Group Project channels in our Discord server.
-
-All project contributors will be credited through our mutual agreement to abide by the [CC BY 4.0 License](https://creativecommons.org/licenses/by/4.0/).  See our [Credits](Credits) page!
+> If you just want to follow along for now, you're welcome to keep an eye on the MT Group Project channels in our Discord server without joining the team or needing to agree to the CC BY license. :)
 
 ### Complete these steps to join our team:
 1. Join our [Discord Server](https://discord.gg/FjTkAQRNf4)
