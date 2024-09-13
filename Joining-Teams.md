@@ -13,7 +13,7 @@ Joining the team means:
 > [!TIP]
 > If you just want to follow along for now, you're welcome to keep an eye on the MT Group Project channels in our Discord server.
 
-All project contributors will be credited through our mutual agreement to abide by the [CC BY 4.0 License](https://creativecommons.org/licenses/by/4.0/).  See our [Credits](../Credits) page!
+All project contributors will be credited through our mutual agreement to abide by the [CC BY 4.0 License](https://creativecommons.org/licenses/by/4.0/).  See our [Credits](Credits) page!
 
 ### Complete these steps to join our team:
 1. Join our [Discord Server](https://discord.gg/FjTkAQRNf4)
