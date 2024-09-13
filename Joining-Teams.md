@@ -1,13 +1,10 @@
-# Automaton Team & Subteams
-
 > [!IMPORTANT]
 > You'll need to join the Automaton Team before joining any of our subteams. Scroll down to learn how to join each team, and use these links to learn specific team details:
 > * [CAD](CAD-Team)
 > * [Project Management](PM-Team)
-> * [Robotics](Robotics-Team)
+> * [Other Teams TBD]
 
-## Join the Automaton Team!
-
+# Join the Automaton Team!
 Joining the team means:
 * You will receive the pingable Discord role `@Automaton Team`, which is used to inform the team about important info and events.
 * You will be added to the credits list for any work you contribute.
@@ -17,7 +14,7 @@ Joining the team means:
 
 All project contributors will be credited through our mutual agreement to abide by the [CC BY 4.0 License](https://creativecommons.org/licenses/by/4.0/).  See our [Credits](../Credits) page!
 
-Complete these steps to join our team:
+### Complete these steps to join our team:
 1. Join our [Discord Server](https://discord.gg/FjTkAQRNf4)
 2. Create an account on [GitHub](https://github.com/signup) (if you don't already have one)
 3. Fill out the [Intake Survey](https://docs.google.com/forms/d/e/1FAIpQLSfe4r7Xk96Bn_d9K9goLb0MOQKijrJGKT1IUNqRkombixZuuA/viewform)
@@ -51,13 +48,17 @@ See specific team wiki pages for more details.
 We’d rather have too many questions than confusion from our team!
 * **Have fun!**  
 If you’re not having fun, why are you even doing this?? :)
-### New member tips for getting up to speed:
+
+### New member tips for getting up to speed
 * Read through this wiki
 * Back-read team channels on Discord, especially `#mtgp-announcements`
 * Watch [meeting recordings](Meetings)
 * Introduce yourself and ask questions in `#automaton-chat` on Discord
 
 We encourage all team members to create a post in the `#self-promotion` channel on Discord so we can all get to know each other a little better!
+
+# Subteams
+Tasks are broken down by team. Please visit each team page to learn more details.
 
 ## CAD Team
 Joining the CAD Team means that you will receive the pingable role `@CAD Team` in Discord; it does not necessarily mean you will be assigned a part.  Part assignments depend on license type, skill level, and availability.
@@ -86,3 +87,7 @@ Please jump to the [PM Team Page](PM) to learn more about the duties of this tea
 * Indicate your interest on the Intake Survey or ping `@PM Team` in Discord.
 * You will be given the role of `@PM Team` in Discord, which is used for pinging the team with important info, meeting times, etc.
 * Once you have made a contribution to a PM task, you will be given the role of `@PM Contributor` in Discord.
+
+## Coding Team
+
+## Robotics Team
