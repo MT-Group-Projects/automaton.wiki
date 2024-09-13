@@ -17,13 +17,13 @@ Thank you for your interest and for following along, and jump here for [How to G
 * [The Project](About-the-Project)
 ### Teams
 * [Join the Automaton Team!](Joining-Teams)
-* [CAD Team](Teams/CAD-Team)
-* [Project Management Team](Teams/PM-Team)
+* [CAD Team](CAD-Team)
+* [Project Management Team](PM-Team)
 ### Reference
 * Photos
 * Video
 ### Meetings
-* [Notes & Recordings](Meetings)
+* [Notes & Recordings](Meetings)  
 52: what parts to focus on  
 06: something  
 links to reference  
