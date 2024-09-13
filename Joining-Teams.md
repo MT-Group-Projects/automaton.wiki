@@ -11,7 +11,7 @@ Joining the team means:
 * You will gain the ability to have tasks assigned to you inside GitHub. 
 
 > [!TIP]
-> (If you just want to follow along for now, you're welcome to keep an eye on the MT Group Project channels in our Discord server.)
+> If you just want to follow along for now, you're welcome to keep an eye on the MT Group Project channels in our Discord server.
 
 All project contributors will be credited through our mutual agreement to abide by the [CC BY 4.0 License](https://creativecommons.org/licenses/by/4.0/).  See our [Credits](../Credits) page!
 
