@@ -1,3 +1,5 @@
+### [Home](https://github.com/MT-Group-Projects/automaton/wiki/)
+***
 ### [About The Automaton](About-the-Automaton)
 ### [About The Project](About-the-Project)
 ***
