@@ -11,3 +11,7 @@ Teams
 
 ### [Meetings](Meetings)  
 ### [Credits](Credits)
+<details>
+<summary>Quick Links</summary>
+test
+</details>
