@@ -11,18 +11,15 @@ Project? same as pinned info?
 </details>
 
 # Team Tasks
-Will's reference images
-* 
+Will's reference images, video, & "the book"
+* https://drive.google.com/drive/folders/1YFHGIguGPab3loTAEZXE9nJK5gTtErg_
 
 Maureen & Will's video from 2022
-* 
+* https://www.youtube.com/watch?v=mOWhRc1ndDs
 
 Images from around the web
 * Andy's Website 
 * Andy's Report
-
-The book
-*
 
 Videos of Automaton from around the web
 * https://www.youtube.com/watch?v=C7oSFNKIlaM cbs 2012
