@@ -12,7 +12,7 @@ Project? same as pinned info?
 
 # Team Tasks
 Will's reference images, video, & "the book"
-* https://drive.google.com/drive/folders/1YFHGIguGPab3loTAEZXE9nJK5gTtErg_
+* [google drive link](https://drive.google.com/drive/folders/1YFHGIguGPab3loTAEZXE9nJK5gTtErg_)
 
 Maureen & Will's video from 2022, with timecode in description
 * https://www.youtube.com/watch?v=mOWhRc1ndDs
