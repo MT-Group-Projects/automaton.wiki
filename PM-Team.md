@@ -11,6 +11,35 @@ Project? same as pinned info?
 </details>
 
 # Team Tasks
+Will's reference images
+* 
+
+Maureen & Will's video from 2022
+* 
+
+Images from around the web
+* Andy's Website 
+* Andy's Report
+
+The book
+*
+
+Videos of Automaton from around the web
+* https://www.youtube.com/watch?v=C7oSFNKIlaM cbs 2012
+* https://www.youtube.com/watch?v=FK6zCvzG3oQ fran 2014 conference, closeups
+* https://www.youtube.com/watch?v=Tv5U_fEvrMA fran 2014 conference, wide shot
+* https://www.youtube.com/watch?v=Yuw30SCP_98 fran 2016 stylus
+* https://www.youtube.com/watch?v=zpJEP6O6-Ho fran 2016 more stylus
+* https://www.youtube.com/watch?v=Nx-aU7Lp2-4 fran mostly dup footage, some photos of chain
+* https://www.youtube.com/watch?v=7ZiH7oF3OMM met 2019
+* https://www.youtube.com/watch?v=OzuooX1wRuQ&t=650s fran 2019 exhibit video, some same shots as met video, can we get the original footage from TFI/Andy?
+* https://www.youtube.com/watch?v=T_04-3BNifQ fran 2023 plotter pen
+
+Images of Drawings Made by the Automaton
+
+
+
+
 ## Intake Survey
 ## Audits
 * Monthly on the 1st
