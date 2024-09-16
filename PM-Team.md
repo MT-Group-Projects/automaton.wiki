@@ -10,6 +10,8 @@ Project? same as pinned info?
 * Intake Survey, lettuce availability, fusion something?
 </details>
 
+# [Team Doc](https://docs.google.com/document/d/1XyRYkyqUcZGdj6v1YtuNt17xHSsPFezMOYtplDyVym8/edit#heading=h.5ug5h0m1eykm)
+
 # Team Tasks
 Will's reference images, video, & "the book"
 * [google drive link](https://drive.google.com/drive/folders/1YFHGIguGPab3loTAEZXE9nJK5gTtErg_)
