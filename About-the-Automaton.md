@@ -2,7 +2,7 @@
 * Clockwork machine that can draw [7 different images](#drawing-samples)
 * Its cam discs store almost 300 kilobits, the largest memory of any automata
 * Came to the [Franklin Institute](https://www.fi.edu/en/science-and-education/collection/maillardets-automaton) in 1928 where Maillardet’s name was revealed after repairs
-* Extensively repaired by [Andy Baron](https://maillardetautomaton.com/) in 2007, read a fascinating series of articles about the repair [here](https://maillardetautomaton.com/nawcc/).
+* Extensively repaired by [Andy Baron](https://maillardetautomaton.com/) in 2007. Read a fascinating series of articles about the repair [here](https://maillardetautomaton.com/nawcc/).
 * Was the inspiration for the 2007 book [The Invention of Hugo Cabret](https://www.theinventionofhugocabret.com/about_hugo_auto.htm) and the 2012 movie [Hugo](https://www.youtube.com/watch?v=fnzCXsjvWDs)
 
 ## See it in motion!
