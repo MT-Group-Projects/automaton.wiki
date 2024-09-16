@@ -1,3 +1,5 @@
+# [Soft-launch Video](https://www.youtube.com/watch?v=LcSd-WFIjHk)
+
 Our replica will:
 * Replicate the look and functionality of an [impressive 1790s Automaton](About-the-Automaton)
 * Be driven by electronics instead of cams to greatly simplify the project (cams may come later)
