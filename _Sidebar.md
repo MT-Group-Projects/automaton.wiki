@@ -1,5 +1,6 @@
 ### [Home](https://github.com/MT-Group-Projects/automaton/wiki/)
 ***
+### [About Machine Thinking](About-Machine-Thinking)
 ### [About The Automaton](About-the-Automaton)
 ### [About The Project](About-the-Project)
 ***
