@@ -15,7 +15,7 @@ Project overview:
 * We hope you build your own as well
 * Throw a big party with the real one at TFI and invite everyone?
 
-See more project details on Will's [Automaton Design Document](https://docs.google.com/document/d/1kLUj2Bg7P0C9cptwEEWt-vENRLDBz3o-3D-2SEQNekY/edit), including description of the three project phases.
+See more project details on Will's [Automaton Design Document](https://docs.google.com/document/d/1kLUj2Bg7P0C9cptwEEWt-vENRLDBz3o-3D-2SEQNekY/edit), including descriptions of the three project phases.
 
 ## Project Timeline
 
